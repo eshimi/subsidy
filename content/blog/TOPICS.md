@@ -32,7 +32,7 @@
 ## 個人向け
 
 - [x] 太陽光発電・蓄電池の補助金：申請前のチェックポイント（2026-12-05-resident-solar-battery-programs.md）
-- [ ] 電気自動車（EV）の補助金：国と自治体の見方
+- [x] 電気自動車（EV）の補助金：国と自治体の見方（2026-12-11-resident-ev-charging-programs）
 - [ ] 子育て世帯が使える給付・補助金の探し方
 - [x] 耐震改修の補助金：診断から申請までの流れ（2026-12-06-resident-seismic-programs.md）
 - [x] 空き家の改修・解体の補助金の探し方（データで扱った：2026-12-07-resident-vacant-house-block-wall.md）
