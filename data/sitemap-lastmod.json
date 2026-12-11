@@ -1,7 +1,7 @@
 {
  "": {
-  "h": "v2:758ddde12420",
-  "d": "2026-12-11"
+  "h": "v2:6dab42c49f7a",
+  "d": "2026-12-12"
  },
  "beginner-guide.html": {
   "h": "v2:e59ff0b557b8",
@@ -72,8 +72,8 @@
   "d": "2026-10-18"
  },
  "sitemap.html": {
-  "h": "v2:54278fe56049",
-  "d": "2026-12-11"
+  "h": "v2:2f1ae778a68b",
+  "d": "2026-12-12"
  },
  "basics/after-adoption.html": {
   "h": "v2:a7c34a684327",
@@ -136,8 +136,8 @@
   "d": "2026-10-15"
  },
  "personal/ev.html": {
-  "h": "v2:7f354fe111d6",
-  "d": "2026-10-15"
+  "h": "v2:53c8a56121b8",
+  "d": "2026-12-12"
  },
  "personal/housing.html": {
   "h": "v2:00345edeba11",
@@ -160,8 +160,8 @@
   "d": "2026-12-10"
  },
  "personal/solar.html": {
-  "h": "v2:ab20471f4711",
-  "d": "2026-12-06"
+  "h": "v2:6a1848f46bd8",
+  "d": "2026-12-12"
  },
  "personal/summary.html": {
   "h": "v2:2fcbb8d85903",
@@ -404,8 +404,8 @@
   "d": "2026-11-28"
  },
  "blog/2026-10-11-personal-popular-subsidies.html": {
-  "h": "v2:652524765580",
-  "d": "2026-12-11"
+  "h": "v2:4da0069adc51",
+  "d": "2026-12-12"
  },
  "blog/2026-10-12-find-subsidy-in-your-city.html": {
   "h": "v2:027cf2ce4401",
@@ -456,208 +456,212 @@
   "d": "2026-10-23"
  },
  "blog/2026-10-23-jgrants-deadline-patterns.html": {
-  "h": "v2:8962168cfb82",
-  "d": "2026-12-11"
+  "h": "v2:1753ee511e0f",
+  "d": "2026-12-12"
  },
  "blog/2026-10-24-gaps-by-purpose.html": {
-  "h": "v2:78c54dcef93b",
-  "d": "2026-12-11"
+  "h": "v2:d7e740e9856e",
+  "d": "2026-12-12"
  },
  "blog/2026-10-25-jgrants-rate-and-limit.html": {
-  "h": "v2:d0da0f2703f0",
-  "d": "2026-12-11"
+  "h": "v2:071e05e67356",
+  "d": "2026-12-12"
  },
  "blog/2026-10-26-resident-programs-data.html": {
-  "h": "v2:6e0d8bae1403",
-  "d": "2026-12-11"
+  "h": "v2:06aad45fe8ce",
+  "d": "2026-12-12"
  },
  "blog/2026-10-27-local-amount-and-stage.html": {
-  "h": "v2:a714cb4ce36a",
-  "d": "2026-12-11"
+  "h": "v2:bc08b125f01f",
+  "d": "2026-12-12"
  },
  "blog/2026-10-28-jgrants-target-scope.html": {
-  "h": "v2:4ceefdd32cfa",
-  "d": "2026-12-11"
+  "h": "v2:1c22b2320782",
+  "d": "2026-12-12"
  },
  "blog/2026-10-29-jgrants-turnover-changes.html": {
-  "h": "v2:0fde40baa95a",
-  "d": "2026-12-11"
+  "h": "v2:769b81674617",
+  "d": "2026-12-12"
  },
  "blog/2026-10-30-prefecture-business-programs.html": {
-  "h": "v2:4f2b2a390800",
-  "d": "2026-12-11"
+  "h": "v2:ae7bdff06e41",
+  "d": "2026-12-12"
  },
  "blog/2026-10-31-industry-specific-local-programs.html": {
-  "h": "v2:6e9c0da288e2",
-  "d": "2026-12-11"
+  "h": "v2:4d93d8853d2c",
+  "d": "2026-12-12"
  },
  "blog/2026-11-01-program-guide-cautions.html": {
-  "h": "v2:2a4441c90f48",
-  "d": "2026-12-11"
+  "h": "v2:67f5d1db8e0a",
+  "d": "2026-12-12"
  },
  "blog/2026-11-02-jgrants-deadline-extensions.html": {
-  "h": "v2:d74882c646ee",
-  "d": "2026-12-11"
+  "h": "v2:da2e5836b63e",
+  "d": "2026-12-12"
  },
  "blog/2026-11-03-resident-prefecture-share.html": {
-  "h": "v2:5c4257880b0f",
-  "d": "2026-12-11"
+  "h": "v2:506cdd6462d5",
+  "d": "2026-12-12"
  },
  "blog/2026-11-04-local-type-names.html": {
-  "h": "v2:809a1866ddbe",
-  "d": "2026-12-11"
+  "h": "v2:4213865230fd",
+  "d": "2026-12-12"
  },
  "blog/2026-11-05-program-guide-skipped-reasons.html": {
-  "h": "v2:a77fd7f250b0",
-  "d": "2026-12-11"
+  "h": "v2:b39e22a4e82b",
+  "d": "2026-12-12"
  },
  "blog/2026-11-06-program-guide-documents.html": {
-  "h": "v2:caea5fc6462c",
-  "d": "2026-12-11"
+  "h": "v2:9fd1254703e5",
+  "d": "2026-12-12"
  },
  "blog/2026-11-07-program-guide-excluded-expenses.html": {
-  "h": "v2:27f4d5cdba0c",
-  "d": "2026-12-11"
+  "h": "v2:ab60ee99590b",
+  "d": "2026-12-12"
  },
  "blog/2026-11-08-local-deadline-month-end.html": {
-  "h": "v2:22da3e0cbadf",
-  "d": "2026-12-11"
+  "h": "v2:ca2052689c60",
+  "d": "2026-12-12"
  },
  "blog/2026-11-09-resident-conditions-keywords.html": {
-  "h": "v2:2a097bbd6184",
-  "d": "2026-12-11"
+  "h": "v2:58898111af61",
+  "d": "2026-12-12"
  },
  "blog/2026-11-10-local-subsidy-rate.html": {
-  "h": "v2:110128dea4bd",
-  "d": "2026-12-11"
+  "h": "v2:1ffe717fce1c",
+  "d": "2026-12-12"
  },
  "blog/2026-11-11-gaps-by-prefecture.html": {
-  "h": "v2:369f3776f2da",
-  "d": "2026-12-11"
+  "h": "v2:b300b5d9c926",
+  "d": "2026-12-12"
  },
  "blog/2026-11-12-gyomu-kaizen-deadline-by-prefecture.html": {
-  "h": "v2:44d47382e989",
-  "d": "2026-12-11"
+  "h": "v2:584e1a2eb063",
+  "d": "2026-12-12"
  },
  "blog/2026-11-13-jgrants-area-scope.html": {
-  "h": "v2:414831ca8b96",
-  "d": "2026-12-11"
+  "h": "v2:9285937b51d2",
+  "d": "2026-12-12"
  },
  "blog/2026-11-14-resident-type-names.html": {
-  "h": "v2:f26ebd5fa96f",
-  "d": "2026-12-11"
+  "h": "v2:21757cb5aad8",
+  "d": "2026-12-12"
  },
  "blog/2026-11-15-resident-unconfirmed-fields.html": {
-  "h": "v2:dab003f632a6",
-  "d": "2026-12-11"
+  "h": "v2:2690e2e5480b",
+  "d": "2026-12-12"
  },
  "blog/2026-11-16-jgrants-round-numbers.html": {
-  "h": "v2:35c4ea96e2eb",
-  "d": "2026-12-11"
+  "h": "v2:9d37b92de166",
+  "d": "2026-12-12"
  },
  "blog/2026-11-17-jgrants-purpose-deadline.html": {
-  "h": "v2:b30186f58c0c",
-  "d": "2026-12-11"
+  "h": "v2:19604e3d69d9",
+  "d": "2026-12-12"
  },
  "blog/2026-11-18-jgrants-deadline-weekday.html": {
-  "h": "v2:fe81d08baba1",
-  "d": "2026-12-11"
+  "h": "v2:8513cdf93aa7",
+  "d": "2026-12-12"
  },
  "blog/2026-11-19-jgrants-days-since-start.html": {
-  "h": "v2:612c988560a3",
-  "d": "2026-12-11"
+  "h": "v2:db70eabda09f",
+  "d": "2026-12-12"
  },
  "blog/2026-11-20-jgrants-attachments.html": {
-  "h": "v2:d2d29f9e7575",
-  "d": "2026-12-11"
+  "h": "v2:ea2d5a4894d2",
+  "d": "2026-12-12"
  },
  "blog/2026-11-21-jgrants-contact-type.html": {
-  "h": "v2:dd2fb66b5d62",
-  "d": "2026-12-11"
+  "h": "v2:6b2dbcd2695c",
+  "d": "2026-12-12"
  },
  "blog/2026-11-22-jgrants-project-end-gap.html": {
-  "h": "v2:6dc35c58c959",
-  "d": "2026-12-11"
+  "h": "v2:ea0e21da5635",
+  "d": "2026-12-12"
  },
  "blog/2026-11-23-program-guide-eligibility.html": {
-  "h": "v2:93a01f3beda6",
-  "d": "2026-12-11"
+  "h": "v2:61ec1e52b50f",
+  "d": "2026-12-12"
  },
  "blog/2026-11-24-program-guide-flow.html": {
-  "h": "v2:0103386be809",
-  "d": "2026-12-11"
+  "h": "v2:eda1bbed0c64",
+  "d": "2026-12-12"
  },
  "blog/2026-11-25-program-guide-eligible-expenses.html": {
-  "h": "v2:019fbd000bb2",
-  "d": "2026-12-11"
+  "h": "v2:c8f5213d294f",
+  "d": "2026-12-12"
  },
  "blog/2026-11-26-program-guide-selection.html": {
-  "h": "v2:80d0441f976f",
-  "d": "2026-12-11"
+  "h": "v2:0a5cc06039a7",
+  "d": "2026-12-12"
  },
  "blog/2026-11-27-program-guide-contact.html": {
-  "h": "v2:21adc1cb3235",
-  "d": "2026-12-11"
+  "h": "v2:19915b573556",
+  "d": "2026-12-12"
  },
  "blog/2026-11-28-jgrants-december-deadlines.html": {
-  "h": "v2:3f363c5f7ef5",
-  "d": "2026-12-11"
+  "h": "v2:83ebeb8e714f",
+  "d": "2026-12-12"
  },
  "blog/2026-11-29-jgrants-new-call-window.html": {
-  "h": "v2:36602bb82136",
-  "d": "2026-12-11"
+  "h": "v2:c4eb1df33425",
+  "d": "2026-12-12"
  },
  "blog/2026-11-30-program-guide-source-recheck.html": {
-  "h": "v2:2d473d8c29b6",
-  "d": "2026-12-11"
+  "h": "v2:ac409ddb18a2",
+  "d": "2026-12-12"
  },
  "blog/2026-12-01-program-guide-application-period.html": {
-  "h": "v2:f73ba334ab48",
-  "d": "2026-12-11"
+  "h": "v2:b326277dd59e",
+  "d": "2026-12-12"
  },
  "blog/2026-12-02-program-guide-upper-limit.html": {
-  "h": "v2:019c099c94c6",
-  "d": "2026-12-11"
+  "h": "v2:3ecd72f2cd3f",
+  "d": "2026-12-12"
  },
  "blog/2026-12-03-jgrants-ended-listings.html": {
-  "h": "v2:5170471088ea",
-  "d": "2026-12-11"
+  "h": "v2:78cc72026f55",
+  "d": "2026-12-12"
  },
  "blog/2026-12-04-resident-relocation-programs.html": {
-  "h": "v2:a5984d7bf1e6",
-  "d": "2026-12-11"
+  "h": "v2:704c3f9dcf33",
+  "d": "2026-12-12"
  },
  "blog/2026-12-05-resident-solar-battery-programs.html": {
-  "h": "v2:965357ac30e9",
-  "d": "2026-12-11"
+  "h": "v2:990d98799797",
+  "d": "2026-12-12"
  },
  "blog/2026-12-06-resident-seismic-programs.html": {
-  "h": "v2:380e51eefec2",
-  "d": "2026-12-11"
+  "h": "v2:3be8fb1d0704",
+  "d": "2026-12-12"
  },
  "blog/2026-12-07-resident-vacant-house-block-wall.html": {
-  "h": "v2:00c78095763d",
-  "d": "2026-12-11"
+  "h": "v2:c4cfdda27a22",
+  "d": "2026-12-12"
  },
  "blog/2026-12-08-resident-childcare-programs.html": {
-  "h": "v2:68d16fd56695",
-  "d": "2026-12-11"
+  "h": "v2:75e5c7c1ace3",
+  "d": "2026-12-12"
  },
  "blog/2026-12-09-resident-barrier-free-programs.html": {
-  "h": "v2:5767efb60b38",
-  "d": "2026-12-11"
+  "h": "v2:6019896da6e6",
+  "d": "2026-12-12"
  },
  "blog/2026-12-10-resident-energy-saving-housing.html": {
-  "h": "v2:432e76d9375b",
-  "d": "2026-12-11"
+  "h": "v2:d5a4c56ca95e",
+  "d": "2026-12-12"
  },
  "blog/2026-12-11-resident-ev-charging-programs.html": {
-  "h": "v2:20d886881d64",
-  "d": "2026-12-11"
+  "h": "v2:e6a39497e3c3",
+  "d": "2026-12-12"
+ },
+ "blog/2026-12-12-resident-fertility-programs.html": {
+  "h": "v2:dcf985472b8e",
+  "d": "2026-12-12"
  },
  "blog/index.html": {
-  "h": "v2:618098e33807",
-  "d": "2026-12-11"
+  "h": "v2:1601a0a3dabe",
+  "d": "2026-12-12"
  },
  "policy/about.html": {
   "h": "v2:21963a2ccc50",
@@ -996,8 +1000,8 @@
   "d": "2026-10-25"
  },
  "area/sendai.html": {
-  "h": "v2:768a00ca0dfc",
-  "d": "2026-10-21"
+  "h": "v2:d08019c32d78",
+  "d": "2026-12-12"
  },
  "area/setagaya.html": {
   "h": "v2:f997fef00774",
