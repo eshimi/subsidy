@@ -1,7 +1,7 @@
 {
  "": {
-  "h": "v2:09bfbebda2e7",
-  "d": "2026-12-27"
+  "h": "v2:f44fa9fecc51",
+  "d": "2026-12-28"
  },
  "beginner-guide.html": {
   "h": "v2:e59ff0b557b8",
@@ -72,8 +72,8 @@
   "d": "2026-10-18"
  },
  "sitemap.html": {
-  "h": "v2:915d96aa3362",
-  "d": "2026-12-27"
+  "h": "v2:47ea0572de90",
+  "d": "2026-12-28"
  },
  "basics/after-adoption.html": {
   "h": "v2:a7c34a684327",
@@ -416,44 +416,44 @@
   "d": "2026-12-27"
  },
  "blog/2026-10-13-popular-subsidies-application-steps-2.html": {
-  "h": "v2:5ad3493490aa",
-  "d": "2026-12-27"
+  "h": "v2:93cf745718e1",
+  "d": "2026-12-28"
  },
  "blog/2026-10-13-popular-subsidies-application-steps.html": {
-  "h": "v2:c9fcb5fd8d92",
-  "d": "2026-12-27"
+  "h": "v2:4aa9b2ef1444",
+  "d": "2026-12-28"
  },
  "blog/2026-10-13-subsidy-for-website.html": {
   "h": "v2:734d8b00cfb8",
   "d": "2026-12-27"
  },
  "blog/2026-10-15-aimitsumori-estimate-tips.html": {
-  "h": "v2:2a813b4bb9c7",
-  "d": "2026-12-27"
+  "h": "v2:1ce8cd7e266d",
+  "d": "2026-12-28"
  },
  "blog/2026-10-15-application-mistakes-checklist.html": {
-  "h": "v2:2f34b56e1007",
-  "d": "2026-12-27"
+  "h": "v2:1795f64cb27b",
+  "d": "2026-12-28"
  },
  "blog/2026-10-16-numerical-plan-tips.html": {
-  "h": "v2:7884456de30f",
-  "d": "2026-10-20"
+  "h": "v2:de413ca0e479",
+  "d": "2026-12-28"
  },
  "blog/2026-10-17-eligible-expenses-basics.html": {
-  "h": "v2:a69204179ae4",
-  "d": "2026-10-20"
+  "h": "v2:7b96864dc876",
+  "d": "2026-12-28"
  },
  "blog/2026-10-18-bonus-points-basics.html": {
-  "h": "v2:f1b763972f4c",
-  "d": "2026-10-20"
+  "h": "v2:d66fa89a900f",
+  "d": "2026-12-28"
  },
  "blog/2026-10-19-cash-flow-prepayment.html": {
-  "h": "v2:d764746ed206",
-  "d": "2026-10-20"
+  "h": "v2:cded943d747f",
+  "d": "2026-12-28"
  },
  "blog/2026-10-20-performance-report-documents.html": {
-  "h": "v2:a2cb5c444831",
-  "d": "2026-10-23"
+  "h": "v2:c8aad9b69d4a",
+  "d": "2026-12-28"
  },
  "blog/2026-10-23-jgrants-deadline-patterns.html": {
   "h": "v2:d32322c2e565",
@@ -716,12 +716,16 @@
   "d": "2026-12-27"
  },
  "blog/2026-12-27-newlywed-housing-support.html": {
-  "h": "v2:e067b1103932",
-  "d": "2026-12-27"
+  "h": "v2:15be1c613f39",
+  "d": "2026-12-28"
+ },
+ "blog/2026-12-28-child-support-agreement-programs.html": {
+  "h": "v2:e976f6a27001",
+  "d": "2026-12-28"
  },
  "blog/index.html": {
-  "h": "v2:b926ee1abbfc",
-  "d": "2026-12-27"
+  "h": "v2:8d19b0436d1b",
+  "d": "2026-12-28"
  },
  "policy/about.html": {
   "h": "v2:21963a2ccc50",
