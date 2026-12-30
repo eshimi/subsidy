@@ -1,7 +1,7 @@
 {
  "": {
-  "h": "v2:a0acfb87568b",
-  "d": "2026-12-30"
+  "h": "v2:e9854aaba89f",
+  "d": "2026-12-31"
  },
  "beginner-guide.html": {
   "h": "v2:e59ff0b557b8",
@@ -72,8 +72,8 @@
   "d": "2026-10-18"
  },
  "sitemap.html": {
-  "h": "v2:71f2d76643c9",
-  "d": "2026-12-30"
+  "h": "v2:ffe9366cd70e",
+  "d": "2026-12-31"
  },
  "basics/after-adoption.html": {
   "h": "v2:a7c34a684327",
@@ -148,8 +148,8 @@
   "d": "2026-12-09"
  },
  "personal/learning.html": {
-  "h": "v2:d626692cbd8c",
-  "d": "2026-12-14"
+  "h": "v2:85daeb4e36f2",
+  "d": "2026-12-31"
  },
  "personal/relocation.html": {
   "h": "v2:ba90d39cbb12",
@@ -401,39 +401,39 @@
  },
  "blog/2026-10-11-blog-start.html": {
   "h": "v2:73b268191cde",
-  "d": "2026-12-30"
+  "d": "2026-12-31"
  },
  "blog/2026-10-11-personal-popular-subsidies.html": {
   "h": "v2:353e5c7b3e7b",
-  "d": "2026-12-30"
+  "d": "2026-12-31"
  },
  "blog/2026-10-12-find-subsidy-in-your-city.html": {
   "h": "v2:03a614d84ce1",
-  "d": "2026-12-30"
+  "d": "2026-12-31"
  },
  "blog/2026-10-13-choose-subsidy-support.html": {
-  "h": "v2:5c9d1c752347",
-  "d": "2026-12-30"
+  "h": "v2:676b559e2b4d",
+  "d": "2026-12-31"
  },
  "blog/2026-10-13-popular-subsidies-application-steps-2.html": {
   "h": "v2:cc15edc5cb5c",
-  "d": "2026-12-30"
+  "d": "2026-12-31"
  },
  "blog/2026-10-13-popular-subsidies-application-steps.html": {
   "h": "v2:08b4903c423a",
-  "d": "2026-12-30"
+  "d": "2026-12-31"
  },
  "blog/2026-10-13-subsidy-for-website.html": {
-  "h": "v2:734d8b00cfb8",
-  "d": "2026-12-30"
+  "h": "v2:e752882837e7",
+  "d": "2026-12-31"
  },
  "blog/2026-10-15-aimitsumori-estimate-tips.html": {
   "h": "v2:47f2880f52f7",
-  "d": "2026-12-30"
+  "d": "2026-12-31"
  },
  "blog/2026-10-15-application-mistakes-checklist.html": {
   "h": "v2:a90c372e582f",
-  "d": "2026-12-30"
+  "d": "2026-12-31"
  },
  "blog/2026-10-16-numerical-plan-tips.html": {
   "h": "v2:481dcf587e78",
@@ -728,12 +728,16 @@
   "d": "2026-12-30"
  },
  "blog/2026-12-30-subsidy-tax-return-individuals.html": {
-  "h": "v2:6419a7a64707",
-  "d": "2026-12-30"
+  "h": "v2:2666ff981b35",
+  "d": "2026-12-31"
+ },
+ "blog/2026-12-31-qualification-subsidy-kyoiku-kunren.html": {
+  "h": "v2:17806296c279",
+  "d": "2026-12-31"
  },
  "blog/index.html": {
-  "h": "v2:4d88ca16a511",
-  "d": "2026-12-30"
+  "h": "v2:5184c00d504e",
+  "d": "2026-12-31"
  },
  "policy/about.html": {
   "h": "v2:21963a2ccc50",

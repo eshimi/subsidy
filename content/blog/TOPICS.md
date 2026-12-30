@@ -38,7 +38,7 @@
 - [x] 空き家の改修・解体の補助金の探し方（データで扱った：2026-12-07-resident-vacant-house-block-wall.md）
 - [x] 移住支援金の基本と、確認したい条件（2026-12-04-resident-relocation-programs.md）
 - [ ] リフォームの補助金は「工事の前に申請」が基本
-- [ ] 学び直し・教育訓練給付の使い方
+- [x] 学び直し・教育訓練給付の使い方（2026-12-31-qualification-subsidy-kyoiku-kunren.md）
 - [x] バリアフリー改修・介護リフォームの補助金（2026-12-09-resident-barrier-free-programs.md）
 
 ## サイトの使い方
