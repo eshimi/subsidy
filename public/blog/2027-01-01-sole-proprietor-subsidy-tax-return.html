@@ -1,0 +1,524 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>個人事業主が受け取った補助金、確定申告はどの年に入れる？持続化補助金は入金が2027年でも「額の確定」が2026年なら2026年分。設備は明細書で所得から外せる</title>
+  <meta name="description" content="個人事業主が補助金・助成金を受け取ったときの確定申告を、国税庁の通達・文書回答と持続化補助金の公募要領で確認。どの年の収入にするか、設備の特例の計算例、消費税の報告までまとめました。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://hojyokin.net/blog/2027-01-01-sole-proprietor-subsidy-tax-return.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="補助金ネット">
+  <meta property="og:title" content="個人事業主が受け取った補助金、確定申告はどの年に入れる？持続化補助金は入金が2027年でも「額の確定」が2026年なら2026年分。設備は明細書で所得から外せる">
+  <meta property="og:description" content="個人事業主が補助金・助成金を受け取ったときの確定申告を、国税庁の通達・文書回答と持続化補助金の公募要領で確認。どの年の収入にするか、設備の特例の計算例、消費税の報告までまとめました。">
+  <meta property="og:url" content="https://hojyokin.net/blog/2027-01-01-sole-proprietor-subsidy-tax-return.html">
+  <meta property="og:image" content="https://hojyokin.net/images/og-image.png">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="個人事業主が受け取った補助金、確定申告はどの年に入れる？持続化補助金は入金が2027年でも「額の確定」が2026年なら2026年分。設備は明細書で所得から外せる">
+  <meta name="twitter:description" content="個人事業主が補助金・助成金を受け取ったときの確定申告を、国税庁の通達・文書回答と持続化補助金の公募要領で確認。どの年の収入にするか、設備の特例の計算例、消費税の報告までまとめました。">
+  <meta name="twitter:image" content="https://hojyokin.net/images/og-image.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700;900&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon-96x96.png" type="image/png" sizes="96x96">
+  <link rel="icon" href="/favicon-192x192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <style>
+    .art-box { background: #fff; border: 1px solid #e6e8ec; border-radius: 12px; padding: 30px 36px 26px; box-shadow: 0 2px 12px rgba(10, 35, 82, 0.06); margin: 0 0 24px; }
+    .art-sec { margin: 0 0 1.8rem; scroll-margin-top: 72px; }
+    .art-sec + .art-sec { padding-top: 0; }
+    .art-sec h2 { display: flex; align-items: center; gap: 10px; font-size: 1.25rem; line-height: 1.5; letter-spacing: -0.02em; margin: 0 0 0.8rem; color: #0a2352; }
+    .art-sec h2::before { content: ""; width: 5px; height: 1.2em; border-radius: 3px; background: #073461; flex-shrink: 0; }
+    @media (max-width: 760px) { .art-box { padding: 20px 16px; } .art-sec h2 { font-size: 1.12rem; } }
+    .area-section { background: white; border: 1px solid #e6e8ec; border-radius: 8px; padding: 32px; margin-bottom: 24px; scroll-margin-top: 72px; }
+    .area-num { display: block; font-family: var(--font-mono); font-size: 0.75rem; color: var(--mute); text-transform: uppercase; margin-bottom: 8px; }
+    .area-section h2 { font-size: 1.4rem; line-height: 1.5; letter-spacing: -0.02em; margin: 0 0 16px; color: #0a2352; }
+    .area-body { max-width: 48em; line-height: 1.85; color: var(--ink); }
+    .area-body p, .area-body li { margin-bottom: 0.7rem; }
+    .area-body ul { margin: 0 0 1rem 1.5rem; padding: 0; }
+    .area-program { border-top: 1px solid #e6e8ec; padding: 18px 0; }
+    .area-program:first-child { border-top: 0; padding-top: 0; }
+    .area-program h3 { font-size: 1.05rem; margin: 0 0 6px; color: #0a2352; }
+    .area-toc { background: #fff; border: 1px solid #e6e8ec; border-radius: 8px; padding: 16px 22px; margin: 0 0 24px; }
+    .area-toc-title { margin: 0 0 8px; font-weight: 700; color: #0a2352; }
+    .area-toc ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+    .area-toc li > a { font-weight: 500; }
+    .area-toc li b { margin-left: 8px; font-size: 0.88rem; color: #073461; }
+    .area-toc-cats { display: flex; flex-wrap: wrap; gap: 4px 6px; margin: 4px 0 0 0; }
+    .area-toc-cats a { font-size: 0.8rem; padding: 1px 10px; border-radius: 999px; background: #eaf3fd; color: #073461; text-decoration: none; }
+    .area-meta { font-size: 0.88rem; color: var(--mute); margin: 0 0 8px; }
+    .area-links { display: flex; flex-wrap: wrap; gap: 12px 24px; margin-top: 16px; padding-top: 16px; border-top: 1px solid #e6e8ec; }
+    .area-links a { color: #2b65b1; font-weight: 500; text-decoration: none; }
+    .area-links a:hover { text-decoration: underline; }
+    .area-title-img { display: inline-block; height: 72px; width: auto; margin-left: 12px; vertical-align: middle; }
+    .area-crumb { font-size: 0.85rem; color: var(--mute); margin-bottom: 1.5rem; }
+    .area-crumb a { color: var(--mute); }
+    .area-note { font-size: 0.9rem; color: var(--mute); line-height: 1.8; border-left: 3px solid #e6e8ec; padding-left: 16px; margin: 2rem 0 0; max-width: 48em; }
+    .area-groups { display: grid; gap: 28px; }
+    .area-groups h2 { font-size: 1.2rem; margin: 0; }
+    .area-pref-head { display: flex; align-items: center; gap: 16px; margin-bottom: 12px; }
+    .area-pref-head img { width: 96px; height: auto; flex-shrink: 0; }
+    h1.display { font-size: clamp(1.4rem, 4.7vw, 3rem); overflow-wrap: anywhere; }
+    .article-hero { margin: 0 0 24px; }
+    .article-hero img { display: block; width: 100%; height: auto; border-radius: 8px; border: 1px solid #e6e8ec; }
+    .article-body h3 { font-size: 1.2rem; margin: 1.6em 0 0.7em; }
+    .article-body ol { margin: 0 0 1rem 1.5rem; padding: 0; }
+    .article-body a { color: #2b65b1; text-decoration: underline; }
+    .article-highlight { background: #f0f5ff; border-left: 3px solid #2b65b1; padding: 14px 18px; margin: 1.2rem 0; border-radius: 4px; }
+    .area-pref-link { margin: 0 0 12px; font-size: 0.9rem; }
+    .area-pref-link a { color: #2b65b1; text-decoration: none; }
+    .area-pref-link a:hover { text-decoration: underline; }
+    .area-groups ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 8px 16px; }
+    .area-groups a { color: #2b65b1; text-decoration: none; }
+    .area-groups a:hover { text-decoration: underline; }
+    .ar-hero { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 20px; align-items: center; background: #faf3e6; border-radius: 16px; padding: 24px 30px; margin: 4px 0 18px; }
+    .ar-kicker { margin: 0; color: #c9411a; font-weight: 700; font-size: 14px; }
+    .ar-hero h1 { margin: 4px 0 8px; font-family: var(--font-display); font-size: clamp(1.4rem, 3.4vw, 1.9rem); line-height: 1.4; color: #0a2352; }
+    .ar-hero h1 em { font-style: normal; font-size: 0.6em; color: var(--mute); margin-left: 6px; white-space: nowrap; }
+    .ar-lead { margin: 0 0 14px; line-height: 1.8; color: var(--ink); }
+    .ar-btns { margin: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+    .ar-btn { display: inline-flex; align-items: center; border-radius: 999px; padding: 9px 20px; font-weight: 700; font-size: 14px; text-decoration: none; }
+    .ar-btn.p { background: #f8602f; color: #fff; }
+    .ar-btn.s { background: #fff; border: 2px solid #073461; color: #073461; padding: 7px 18px; }
+    .ar-hero-img { height: 150px; width: auto; max-width: 240px; object-fit: contain; }
+    .ar-goals { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; margin: 0 0 24px; }
+    .ar-goals a, .ar-goals .is-none { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 14px 6px; border-radius: 12px; background: #fff; box-shadow: 0 2px 10px rgba(10, 35, 82, 0.1); border-bottom: 3px solid #2b65b1; text-decoration: none; text-align: center; transition: transform 0.15s, box-shadow 0.15s; }
+    .ar-goals a:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(10, 35, 82, 0.18); }
+    .ar-goals .is-none { opacity: 0.55; border-bottom-color: #cdd3dd; box-shadow: none; border: 1px dashed #cdd3dd; }
+    .ar-goals i { font-style: normal; font-size: 26px; line-height: 1.2; }
+    .ar-goals b { color: #0a2352; font-size: 14px; }
+    .ar-goals small { color: var(--mute); font-size: 12px; }
+    .area-cat span { margin-left: 10px; font-size: 0.8rem; font-weight: 500; color: var(--mute); }
+    .ar-table { border: 1px solid #e6e8ec; border-radius: 10px; overflow: hidden; margin: 0 0 22px; }
+    .ar-head, .ar-row { display: grid; grid-template-columns: minmax(0, 1fr) 200px 56px; gap: 12px; align-items: center; padding: 12px 16px; }
+    .ar-head { background: #f2f5fa; color: var(--mute); font-size: 12px; font-weight: 700; padding-top: 9px; padding-bottom: 9px; }
+    .ar-row { border-top: 1px solid #e6e8ec; scroll-margin-top: 72px; }
+    .ar-row:target { background: #fff8e6; }
+    .ar-row.is-ended { opacity: 0.6; }
+    .ar-tag { display: inline-block; margin-right: 8px; font-size: 11px; font-weight: 700; padding: 1px 9px; border-radius: 999px; background: #e8f2ec; color: #1f5d39; line-height: 1.6; vertical-align: 1px; }
+    .ar-name b { display: block; color: #0a2352; font-size: 15px; line-height: 1.5; }
+    .ar-name small { display: block; margin-top: 3px; color: var(--mute); font-size: 12.5px; line-height: 1.7; }
+    .ar-prov { display: block; margin-top: 3px; color: #8a96a8; font-size: 12px; }
+    .ar-amt { font-weight: 700; color: #c9411a; font-size: 14px; line-height: 1.6; }
+    .ar-amt-na { font-weight: 500; color: var(--mute); }
+    .ar-go { color: #2b65b1; font-weight: 700; font-size: 13px; text-align: right; text-decoration: none; white-space: nowrap; }
+    .ar-go:hover { text-decoration: underline; }
+    @media (max-width: 760px) {
+      .ar-hero { grid-template-columns: minmax(0, 1fr); padding: 20px 18px; }
+      .ar-hero-img { display: none; }
+      .ar-goals { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .ar-head { display: none; }
+      .ar-row { grid-template-columns: minmax(0, 1fr) auto; gap: 6px 10px; }
+      .ar-name { grid-column: 1 / 3; }
+      .ar-amt { grid-column: 1; }
+      .ar-go { grid-column: 2; }
+    }
+    @media (max-width: 760px) { .area-section { padding: 22px; } .area-section h2 { font-size: 1.2rem; } .area-title-img { height: 48px; } }
+  
+    .feature-table { width: 100%; border-collapse: collapse; margin: 8px 0 16px; font-size: 0.92rem; }
+    .feature-table th, .feature-table td { border: 1px solid #e6e8ec; padding: 10px 12px; text-align: left; vertical-align: top; }
+    .feature-table thead th { background: #f4f6f8; }
+    .table-wrap { overflow-x: auto; }
+    .glossary dt { font-weight: 700; margin-top: 12px; }
+    .glossary dd { margin: 4px 0 0; }
+    .feature-card { display: block; padding: 20px 0; border-top: 1px solid #e6e8ec; text-decoration: none; }
+    .feature-card:first-child { border-top: 0; }
+    .feature-card h2 { font-size: 1.2rem; margin: 0 0 6px; }
+    .feature-card p { margin: 0; color: var(--mute); }
+
+  </style>
+  <meta name="google-adsense-account" content="ca-pub-7811993263471350">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7811993263471350"
+     crossorigin="anonymous"></script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-J5DWZQLCB0"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-J5DWZQLCB0');
+  </script>
+  <!-- seo:start -->
+  <meta name="keywords" content="確定申告,個人事業主,持続化補助金,減価償却,消費税,補助金ブログ,申請,公募要領,実績報告,交付決定">
+  <meta property="article:published_time" content="2027-01-01">
+  <meta property="article:modified_time" content="2027-01-01">
+  <meta property="article:tag" content="確定申告">
+  <meta property="article:tag" content="個人事業主">
+  <meta property="article:tag" content="持続化補助金">
+  <meta property="article:tag" content="減価償却">
+  <meta property="article:tag" content="消費税">
+  <meta property="article:tag" content="補助金ブログ">
+  <meta property="article:tag" content="申請">
+  <meta property="article:tag" content="公募要領">
+  <meta property="article:tag" content="実績報告">
+  <meta property="article:tag" content="交付決定">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"個人事業主が受け取った補助金、確定申告はどの年に入れる？持続化補助金は入金が2027年でも「額の確定」が2026年なら2026年分。設備は明細書で所得から外せる","description":"個人事業主が補助金・助成金を受け取ったときの確定申告を、国税庁の通達・文書回答と持続化補助金の公募要領で確認。どの年の収入にするか、設備の特例の計算例、消費税の報告までまとめました。","url":"https://hojyokin.net/blog/2027-01-01-sole-proprietor-subsidy-tax-return.html","mainEntityOfPage":{"@type":"WebPage","@id":"https://hojyokin.net/blog/2027-01-01-sole-proprietor-subsidy-tax-return.html"},"inLanguage":"ja","image":["https://hojyokin.net/images/banner/b04.webp"],"keywords":"確定申告, 個人事業主, 持続化補助金, 減価償却, 消費税, 補助金ブログ, 申請, 公募要領, 実績報告, 交付決定","articleSection":"ブログ","author":{"@type":"Organization","name":"補助金ネット","url":"https://hojyokin.net/"},"publisher":{"@type":"Organization","name":"補助金ネット","url":"https://hojyokin.net/","logo":{"@type":"ImageObject","url":"https://hojyokin.net/images/og-image.png"}},"datePublished":"2027-01-01","dateModified":"2027-01-01"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"補助金ネット","item":"https://hojyokin.net/"},{"@type":"ListItem","position":2,"name":"ブログ","item":"https://hojyokin.net/blog/index.html"},{"@type":"ListItem","position":3,"name":"個人事業主が受け取った補助金、確定申告はどの年に入れる？持続化補助金は入金が2027年でも「額の確定」が2026年なら2026年分。設備は明細書で所得から外せる","item":"https://hojyokin.net/blog/2027-01-01-sole-proprietor-subsidy-tax-return.html"}]}</script>
+  <!-- seo:end -->
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="wordmark" href="../" aria-label="補助金ネット トップ"><img src="../images/logo-header-v5.webp" alt="補助金ネット"></a>
+      <nav class="topnav" id="topnav" aria-label="サイト内">
+        <details class="navdrop">
+          <summary>探す</summary>
+          <div class="navdrop-panel">
+            <a href="../who/sole-proprietor.html">個人事業主</a>
+            <a href="../who/sme.html">中小企業</a>
+            <a href="../who/startup.html">創業・副業</a>
+            <a href="../personal/summary.html">個人の方</a>
+            <a href="../grants/prefectures.html">都道府県別</a>
+            <a href="../area/index.html">市区町村別</a>
+            <a href="../search.html">キーワード</a>
+            <a href="../grants/purposes.html">目的別</a>
+            <a href="../grants/industries.html">業種別</a>
+            <a href="../search.html?within=90&sort=end">締切が近い順</a>
+            <a href="../programs/index.html">くわしい解説つきの制度（制度ガイド）</a>
+            <a href="../hitsuyo.html">やりたいこと・ほしいものから探す</a>
+          </div>
+        </details>
+        <details class="navdrop">
+          <summary>管理する</summary>
+          <div class="navdrop-panel">
+            <a href="../mypage.html">マイページ</a>
+            <a href="../hantei.html">AI補助金判定</a>
+            <a href="../plan.html">事業計画書AI</a>
+            <a href="../research/index.html">補助金データ</a>
+            <a href="../consult.html">無料相談</a>
+            <a href="../research/business.html">事業向けリサーチデータ</a>
+            <a href="../research/personal.html">個人向けリサーチデータ</a>
+            <a href="../research/quality.html">データの品質レポート</a>
+            <a href="../research/changes.html">制度の変更履歴</a>
+          </div>
+        </details>
+        <details class="navdrop">
+          <summary>学ぶ</summary>
+          <div class="navdrop-panel">
+            <a href="../basics/index.html">基礎知識</a>
+            <a href="../basics/flow.html">申請の流れ</a>
+            <a href="../cases/index.html">活用事例</a>
+            <a href="../news/index.html">補助金ニュース</a>
+            <a href="../blog/index.html">ブログ</a>
+            <a href="../columns.html">コラム</a>
+            <a href="../basics/glossary.html">用語集</a>
+            <a href="../basics/business-plan.html">事業計画書の書き方</a>
+            <a href="../real-life.html">補助金のリアル</a>
+            <a href="../feature/popular.html">特に人気の5つの補助金</a>
+            <a href="../feature/index.html">主な補助金の特集</a>
+            <a href="../background/index.html">補助金はなぜできたのか（制度の背景）</a>
+            <a href="../compare/index.html">比較記事</a>
+            <a href="../roadmap.html">創業・副業のガイド</a>
+          </div>
+        </details>
+        <details class="navdrop">
+          <summary>サイトについて</summary>
+          <div class="navdrop-panel">
+            <a href="../guide.html">使い方</a>
+            <a href="../policy/about.html">運営者情報</a>
+            <a href="../policy/sources.html">出典・更新方針</a>
+            <a href="../policy/contact.html">お問い合わせ</a>
+            <a href="../sitemap.html">サイトマップ</a>
+          </div>
+        </details>
+        <a href="../plan.html" class="nav-ai">AI計画書</a>
+        <a href="../consult.html" class="nav-cta">無料相談</a>
+      </nav>
+      <button type="button" class="nav-toggle" aria-controls="topnav" aria-expanded="false">メニュー</button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <nav class="area-crumb" aria-label="パンくず"><a href="../">補助金ネット</a> ＞ <a href="index.html">ブログ</a> ＞ 個人事業主が受け取った補助金、確定申告はどの年に入れる？持続化補助金は入金が2027年でも「額の確定」が2026年なら2026年分。設備は明細書で所得から外せる</nav>
+
+    <div class="pb-banner" style="background-image: url('../images/banner/b04.webp')"><h1 class="pb-title">個人事業主が受け取った補助金、確定申告はどの年に入れる？持続化補助金は入金が2027年でも「額の確定」が2026年なら2026年分。設備は明細書で所得から外せる</h1></div>
+    <div style="margin-bottom: 2rem;">
+      <p class="label" style="margin-bottom: 0.5rem;">ブログ</p>
+      <p class="lead" style="margin-bottom: 0;">個人事業主が補助金・助成金を受け取ったときの確定申告を、国税庁の通達・文書回答と持続化補助金の公募要領で確認。どの年の収入にするか、設備の特例の計算例、消費税の報告までまとめました。</p>
+      <p class="bl-meta"><span class="bl-cat bl-cat-apply">申請のしかた</span><span>公開 <time datetime="2027-01-01">2027年1月1日</time></span><span>読了 約11分</span><a href="index.html#cat=%E7%94%B3%E8%AB%8B%E3%81%AE%E3%81%97%E3%81%8B%E3%81%9F">同じカテゴリの記事を見る <span aria-hidden="true">→</span></a></p>
+      <div role="region" class="bl-points bl-points--m" aria-labelledby="bl-pt-m">
+        <h2 id="bl-pt-m">この記事のポイント</h2>
+        <ol>
+          <li>持続化補助金は入金日ではなく補助金の額の確定を受けた年度の収益として計上する</li>
+          <li>設備に充てた分は明細書を付ければ収入から外せるが減価償却費もその分だけ小さくなる</li>
+          <li>設備を買った翌年に補助金を受けると一部は収入に残り未償却の割合で計算する</li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="page-split"><div class="page-main">
+<div class="art-box">
+<section class="art-sec" aria-labelledby="s0"><h2 id="s0">はじめに</h2>
+      <div class="area-body">
+        <p>事業のために受け取った補助金は、原則として事業所得の収入になります。<strong>どの年の収入にするかは、入金日だけでは決まりません</strong>。たとえば小規模事業者持続化補助金の公募要領は、「補助金の額の確定を受けた事業年度」の収益として計上すると定めています。2026年12月に確定通知を受け、入金が2027年1月になった方は、2026年分の申告に入れることになります。</p>
+        <p>機械や店舗の改装など、固定資産に使った分には、収入から外せる特例があります。2026年分の所得税の申告期限は2027年3月15日（月）、個人事業者の消費税は3月31日（水）です。1月のうちに確かめたい点を、国税庁の資料と公募要領から順に整理しました。</p>
+      </div>
+    </section>
+
+    <div class="sec-divider" aria-hidden="true"><img src="../images/dividers/div-01.webp" alt="" loading="lazy"></div>
+
+    <section class="art-sec" aria-labelledby="s1"><h2 id="s1">まず「どの年の収入か」を通知書の日付で決める</h2>
+      <div class="area-body">
+        <p>国税庁は、収入の時期を「お金を受け取った日」ではなく「収入すべき権利の確定した」時で決めると説明しています。補助金や助成金の種類ごとに、確認できた決まりは次のとおりです。</p>
+        <div class="table-wrap"><table class="feature-table">
+          <thead><tr><th scope="col">受け取ったもの</th><th scope="col">収入にする年</th><th scope="col">根拠</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">小規模事業者持続化補助金</th><td>補助金の額の確定を受けた年</td><td>公募要領（第20回・第9版）</td></tr>
+            <tr><th scope="row">休業手当・賃金・職業訓練費などを補う、雇用保険法などに基づく給付金</th><td>休業や訓練などの事実があった年。金額が未定なら見積もる</td><td>所得税基本通達36・37共－24</td></tr>
+            <tr><th scope="row">定年延長や高齢者の雇用などに対する、同じ法令に基づく奨励金</th><td>支給決定があった年</td><td>所得税基本通達36・37共－25</td></tr>
+            <tr><th scope="row">上のどれにも当たらない補助金</th><td>交付要綱と通知書をもとに、税務署に確認</td><td>―</td></tr>
+          </tbody>
+        </table></div>
+        <p>間違えやすいのは2行目です。2026年11月に従業員を休ませ、休業手当を補う給付金の決定が2027年2月に出る場合でも、2026年分の収入に見積額を入れます。経費（休業手当）と収入を同じ年にそろえる考え方です。</p>
+        <p>持続化補助金は反対に、経費と収入の年がずれることがあります。2026年10月にチラシ代を払い、額の確定が2027年2月なら、<strong>経費は2026年分、補助金は2027年分です</strong>。2026年の所得は小さく、2027年は大きく出ます。2027年に使う納税資金を、入金された補助金から取り分けておくと安心です。</p>
+        <p>なお、交付決定通知書と確定通知書は別の書類です。交付決定は「この計画で進めてよい」という通知で、額の確定は、実績報告の審査を終えて支払額が決まったという通知です。両方の日付を控えてください。</p>
+      </div>
+    </section>
+
+    <div class="sec-divider" aria-hidden="true"><img src="../images/dividers/div-02.webp" alt="" loading="lazy"></div>
+
+    <section class="art-sec" aria-labelledby="s2"><h2 id="s2">「一時所得で50万円まで非課税」は、事業の補助金には使えない</h2>
+      <div class="area-body">
+        <p>暮らしの補助金は一時所得になるものが多く、最高50万円の特別控除があります。では、事業用の機械を買うための補助金も、一時所得として申告できるのでしょうか。</p>
+        <p>名古屋国税局に、この質問をした個人事業者がいます。県の補助金で機械装置を買い、補助金を一時所得にしたいという照会でした。回答は「事業の遂行に付随して生じた収入」なので<strong>一時所得には当たらず、事業所得の収入に入れる</strong>というものです。</p>
+        <p>商品の売上とは分けて、青色申告決算書なら「雑収入」、収支内訳書なら「その他の収入」の欄に入れます。帳簿の摘要に補助金の名前と確定日を残すと、後で見返しやすくなります。補助金は消費税の課税の対象外（不課税）なので、会計ソフトの税区分も売上とは分けてください。</p>
+      </div>
+    </section>
+
+    <div class="sec-divider" aria-hidden="true"><img src="../images/dividers/div-03.webp" alt="" loading="lazy"></div>
+
+    <section class="art-sec" aria-labelledby="s3"><h2 id="s3"><img class="sec-icon" src="../images/icons/icon-47.png" alt="" width="30" height="30" loading="lazy">設備に充てた分は、明細書で収入から外せる</h2>
+      <div class="area-body">
+        <p>国や自治体の補助金で固定資産を取得・改良したときは、確定申告書に「国庫補助金等の総収入金額不算入に関する明細書」を付けると、その分を収入に入れずに済みます。法人の「圧縮記帳」に近い仕組みです。</p>
+        <p>2026年7月に150万円の機械を買い、同じ年に補助金100万円の交付と額の確定を受けた例で比べます。耐用年数10年、定額法（償却率0.100）、事業での使用は6か月と仮定しました。</p>
+        <div class="table-wrap"><table class="feature-table">
+          <thead><tr><th scope="col">2026年分の計算</th><th scope="col">特例を使わない</th><th scope="col">特例を使う</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">収入に入れる補助金</th><td>100万円</td><td>0円</td></tr>
+            <tr><th scope="row">機械の取得価額</th><td>150万円</td><td>50万円</td></tr>
+            <tr><th scope="row">2026年の減価償却費</th><td>7万5,000円</td><td>2万5,000円</td></tr>
+            <tr><th scope="row">所得への影響</th><td>92万5,000円の増加</td><td>2万5,000円の減少</td></tr>
+          </tbody>
+        </table></div>
+        <p>2026年分の所得は、95万円の差になります。ただし、<strong>税金がなくなるわけではありません</strong>。特例を使うと、翌年以降の減価償却費も3分の1に減ります。償却を終えるまで通算すると、どちらも所得への影響は50万円の減少で同じです。特例は、税金の負担を後の年に分ける仕組みだと考えてください。</p>
+        <p>赤字の年や、所得が少なく税率の低い年なら、使わないほうが合う場合もあります。迷ったら両方の税額を試算しましょう。</p>
+        <p>対象は固定資産に充てた部分だけです。チラシ代、展示会の出展料、専門家への謝金に充てた補助金は、そのまま収入に入れます。1つの補助金で機械と広告の両方を払った方は、確定通知書と実績報告書を見て、補助額を分けてください。</p>
+      </div>
+    </section>
+
+    <div class="sec-divider" aria-hidden="true"><img src="../images/dividers/div-04.webp" alt="" loading="lazy"></div>
+
+    <section class="art-sec" aria-labelledby="s4"><h2 id="s4">年をまたいだとき：買った翌年に補助金が出る場合</h2>
+      <div class="area-body">
+        <p>補助金は後払いが基本なので、設備を買った年と補助金を受けた年がずれることは珍しくありません。東京国税局の回答と明細書の書き方から、2つの場合を確認できました。</p>
+        <p><strong>設備が先、補助金が翌年の場合</strong></p>
+        <p>買った年は、補助金がないものとして、取得額の全額をもとに減価償却します。補助金が出た年に特例を使い、次の式で外せる額を計算します。</p>
+        <ul>
+          <li>外せる額 ＝ 補助金 ×（取得額 − 確定日までの減価償却の累計額）÷ 取得額</li>
+        </ul>
+        <p>前の例で補助金が2027年に出て、確定日までの償却の累計が7万5,000円だったとします。外せるのは100万円 ×（150万円 − 7万5,000円）÷ 150万円 ＝ 95万円です。<strong>残る5万円は、2027年分の収入に入れます</strong>。すでに経費にした分に対応する補助金だからです。2026年分の申告書を出し直すのではなく、2027年分で調整します。</p>
+        <p><strong>補助金が先、設備が翌年の場合</strong></p>
+        <p>2年度にわたる園舎の建て替えで、1年目の補助金を先に受け取った個人事業主の例です。固定資産を取得する見込みがあるなら、受け取った年の収入に入れなくてよいと、東京国税局が2026年2月18日の回答で認めています。ここでも条件は明細書です。取得予定の年月日、見込額とその内訳を書いて、受け取った年の申告書に付けます。</p>
+        <p>どちらの回答も、照会した人の事実関係を前提にしたものです。設備の補助金で、額の確定が2026年、入金が2027年と分かれた場合をそのまま扱った例は、今回見つかりませんでした。明細書をどちらの年に付けるかは、税務署に確認してください。</p>
+      </div>
+    </section>
+
+    <div class="sec-divider" aria-hidden="true"><img src="../images/dividers/div-05.webp" alt="" loading="lazy"></div>
+
+    <section class="art-sec" aria-labelledby="s5"><h2 id="s5">消費税の申告後に、補助金の一部を返すことがある</h2>
+      <div class="area-body">
+        <p>所得税とは別に、消費税の確認も残ります。仕入れで払った消費税を申告で差し引いたうえ、同じ消費税分を補助金でも受け取ると、二重の利益になるためです。持続化補助金の扱いは、事業者の区分で分かれます。</p>
+        <ul>
+          <li><strong>一般課税の事業者</strong>：補助対象の経費は税抜で計算する。初めから消費税分を除いておく</li>
+          <li><strong>免税・簡易課税・3割特例の事業者</strong>：税込で計算することもできる</li>
+        </ul>
+        <p>税込で補助を受けた後、消費税の申告で差し引く額（仕入控除税額）が確定したときは、事務局への報告が必要です。商工会地区の交付規程では、返還を命じられたら20日以内が期限で、遅れると年10.95%の延滞金がかかります。<strong>申請のときは免税で、途中から一般課税になった方は、とくに確認してください</strong>。</p>
+        <p>山梨県の案内のように、返す額が0円でも報告書の提出を求める例もあります。「うちは免税だから関係ない」と決めず、要綱の「仕入控除税額」の項目を読みましょう。</p>
+      </div>
+    </section>
+
+    <div class="sec-divider" aria-hidden="true"><img src="../images/dividers/div-06.webp" alt="" loading="lazy"></div>
+
+    <section class="art-sec" aria-labelledby="s6"><h2 id="s6"><img class="sec-icon" src="../images/icons/icon-04.png" alt="" width="30" height="30" loading="lazy">1月のうちにそろえる5つの書類</h2>
+      <div class="area-body">
+        <ol>
+          <li><strong>交付決定通知書と額の確定通知書</strong>：日付で収入の年を決める。明細書には、補助金の名称、交付の目的、交付を受けた日と金額を書く</li>
+          <li><strong>入金がわかる通帳</strong>：確定と入金が年をまたいだら、12月31日時点の未収として記録する</li>
+          <li><strong>実績報告書の控え</strong>：補助額を、固定資産の分とそれ以外の分に分ける</li>
+          <li><strong>設備の請求書と、使い始めた日の記録</strong>：減価償却の月数を数えるのに使う</li>
+          <li><strong>交付要綱・公募要領</strong>：収入の時期、消費税の報告、財産の処分制限を確かめる</li>
+        </ol>
+        <p>書類は、申告が終わっても捨てないでください。持続化補助金では、補助事業が終わった年度の終了後5年間の保存が必要です。単価50万円（税抜）以上の機械などは、一定の期間、承認なしに売ることや捨てることもできません。</p>
+        <p>税務署に相談するときは、「補助金の名前と交付元」「額の確定日」「何を買い、いつ使い始めたか」の3つを伝えると話が早く進みます。民間の事務局を通じて支払われた補助金は、特例の対象になる「国庫補助金等」に当たるかも、あわせて聞いてください。</p>
+        <p>この記事は、公表資料をもとにした参考情報で、補助金の受給や税額を保証するものではありません。計算例は仮定の数字です。税金の扱いは事業の状況で変わるため、申告の前に、必ず税務署や税理士、補助金の事務局に確認してください。</p>
+      </div>
+    </section>
+
+    <div class="sec-divider" aria-hidden="true"><img src="../images/dividers/div-07.webp" alt="" loading="lazy"></div>
+
+    <section class="art-sec" aria-labelledby="s7"><h2 id="s7"><img class="sec-icon" src="../images/icons/icon-32.png" alt="" width="30" height="30" loading="lazy">出典（いずれも2027年1月1日に確認）</h2>
+      <div class="area-body">
+        <ul>
+          <li>国税庁（申告期限と基本）：<a href="https://www.nta.go.jp/taxes/shiraberu/shinkoku/tokushu/index.htm" target="_blank" rel="noopener">令和8年分 確定申告特集</a>、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2200.htm" target="_blank" rel="noopener">No.2200 収入金額とその計算</a>、<a href="https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/05/16.htm" target="_blank" rel="noopener">所得税基本通達36・37共－24、25</a>、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6157.htm" target="_blank" rel="noopener">No.6157 消費税の不課税の具体例</a></li>
+          <li>国税庁（設備の特例）：<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2202.htm" target="_blank" rel="noopener">No.2202 国庫補助金等を受け取ったとき</a>、<a href="https://www.nta.go.jp/taxes/tetsuzuki/shinsei/annai/shinkoku/annai/pdf/6-029-ki.pdf" target="_blank" rel="noopener">明細書の書き方</a>、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2100.htm" target="_blank" rel="noopener">No.2100 減価償却のあらまし</a></li>
+          <li>国税局の文書回答：<a href="https://www.nta.go.jp/about/organization/nagoya/bunshokaito/shotoku/161214/index.htm" target="_blank" rel="noopener">名古屋国税局 機械装置の補助金の所得区分</a>、<a href="https://www.nta.go.jp/about/organization/tokyo/bunshokaito/shotoku/34/02.htm" target="_blank" rel="noopener">東京国税局 固定資産を取得した後に補助金を受ける場合</a>、<a href="https://www.nta.go.jp/about/organization/tokyo/bunshokaito/shotoku/260218/01.htm" target="_blank" rel="noopener">東京国税局 補助金の確定後に固定資産を取得する場合</a></li>
+          <li>補助金の要領：<a href="https://official.jizokukanb.com/shinsei" target="_blank" rel="noopener">小規模事業者持続化補助金（商工会地区）公募要領第9版・参考資料・交付規程</a>、<a href="https://www.pref.yamanashi.jp/documents/95751/02osirase.pdf" target="_blank" rel="noopener">山梨県 仕入控除税額の報告について</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="sec-divider" aria-hidden="true"><img src="../images/dividers/div-08.webp" alt="" loading="lazy"></div>
+
+    <section class="art-sec" aria-labelledby="s8"><h2 id="s8">次に読むとよいページ</h2>
+      <div class="area-body">
+        <ul>
+          <li><a href="2026-12-30-subsidy-tax-return-individuals.html">個人が2026年に受け取った補助金の確定申告</a>：移住支援金や自宅の改修など、事業と関係のない補助金も受け取った方は、こちらの一時所得の計算と分けて考えてください。</li>
+          <li><a href="2026-10-20-performance-report-documents.html">実績報告で必要な書類の整え方</a>：額の確定は、実績報告の審査の後に出ます。これから報告する方が、書類の不足で確定を遅らせないための確認に使えます。</li>
+          <li><a href="2026-10-25-jgrants-rate-and-limit.html">国の公募の補助率・上限額・完了期限の集計</a>：2026年10月の集計では、完了期限がわかる102件のうち60件が2027年2〜3月でした。該当する方は、補助金が2027年分の収入になる可能性を見込んで資金を準備できます。</li>
+          <li><a href="../basics/tax.html">補助金の税金と会計</a>：法人の扱いも含めた基本と、税理士への質問の例をまとめています。</li>
+        </ul>
+      </div>
+    </section>
+</div>
+
+    <p class="area-note">最終更新日：2027年1月1日</p>
+
+    <nav class="bl-pn" aria-label="前後の記事">
+      <a class="bl-pn-card" href="2026-12-31-qualification-subsidy-kyoiku-kunren.html"><small>← 前の記事</small><b>資格取得の補助は、国の教育訓練給付と市の制度を両方使える？15市区町の決まりを比較：差し引き5、重複できる2、対象外2。4月開講の講座は3月中旬までに手続き</b></a>
+      <a class="bl-pn-card bl-pn-list" href="index.html"><small>ブログの一覧へ</small><b>記事の一覧に戻る <span aria-hidden="true">→</span></b></a>
+    </nav>
+    <section class="bl-rel" aria-labelledby="bl-rel">
+      <h2 id="bl-rel">同じカテゴリ「申請のしかた」の記事</h2>
+      <div class="bl-rel-grid">
+        <a class="bl-rel-card" href="2026-12-30-subsidy-tax-return-individuals.html"><span class="bl-cat bl-cat-apply">申請のしかた</span><b>個人が2026年に受け取った補助金、確定申告は必要？会社員の目安は「合計90万円」。移住支援金100万円は申告、不妊治療の助成は非課税</b><span class="bl-rel-m">2026年12月30日　約13分</span></a>
+        <a class="bl-rel-card" href="2026-12-29-scholarship-repayment-support.html"><span class="bl-cat bl-cat-apply">申請のしかた</span><b>奨学金の返還を補助する27自治体の期限を確認：1月4日に受付が始まる市が多く、佐賀市は1月5日で締切。就職や転入の「前」に登録が要る制度も</b><span class="bl-rel-m">2026年12月29日　約14分</span></a>
+        <a class="bl-rel-card" href="2026-12-28-child-support-agreement-programs.html"><span class="bl-cat bl-cat-apply">申請のしかた</span><b>養育費の公正証書・保証料を補助する24自治体を比較：期限は「作成から6か月」が10市、高知市は作る前の申請が必須。4月に始まった法定養育費との違いも確認</b><span class="bl-rel-m">2026年12月28日　約13分</span></a>
+      </div>
+    </section>
+<!-- tags:start -->
+<nav class="art-tags" aria-label="タグ"><span class="art-tags-label">タグ</span><ul><li><a href="../search.html?q=%E7%A2%BA%E5%AE%9A%E7%94%B3%E5%91%8A" rel="tag">#確定申告</a></li><li><a href="../search.html?q=%E5%80%8B%E4%BA%BA%E4%BA%8B%E6%A5%AD%E4%B8%BB" rel="tag">#個人事業主</a></li><li><a href="../search.html?q=%E6%8C%81%E7%B6%9A%E5%8C%96%E8%A3%9C%E5%8A%A9%E9%87%91" rel="tag">#持続化補助金</a></li><li><a href="../search.html?q=%E6%B8%9B%E4%BE%A1%E5%84%9F%E5%8D%B4" rel="tag">#減価償却</a></li><li><a href="../search.html?q=%E6%B6%88%E8%B2%BB%E7%A8%8E" rel="tag">#消費税</a></li><li><a href="index.html" rel="tag">#補助金ブログ</a></li><li><a href="../search.html?q=%E7%94%B3%E8%AB%8B" rel="tag">#申請</a></li><li><a href="../search.html?q=%E5%85%AC%E5%8B%9F%E8%A6%81%E9%A0%98" rel="tag">#公募要領</a></li><li><a href="../search.html?q=%E5%AE%9F%E7%B8%BE%E5%A0%B1%E5%91%8A" rel="tag">#実績報告</a></li><li><a href="../search.html?q=%E4%BA%A4%E4%BB%98%E6%B1%BA%E5%AE%9A" rel="tag">#交付決定</a></li></ul></nav>
+<!-- tags:end -->
+</div><aside class="page-side" aria-label="関連ページ">
+    <!-- side-top:start -->
+    <nav class="related-links" aria-label="このページの内容">
+      <h2>このページの内容</h2>
+      <ul>
+        <li><a href="#s0">はじめに</a></li>
+        <li><a href="#s1">まず「どの年の収入か」を通知書の日付で決める</a></li>
+        <li><a href="#s2">「一時所得で50万円まで非課税」は、事業の補助金には使えない</a></li>
+        <li><a href="#s3">設備に充てた分は、明細書で収入から外せる</a></li>
+        <li><a href="#s4">年をまたいだとき：買った翌年に補助金が出る場合</a></li>
+        <li><a href="#s5">消費税の申告後に、補助金の一部を返すことがある</a></li>
+        <li><a href="#s6">1月のうちにそろえる5つの書類</a></li>
+        <li><a href="#s7">出典（いずれも2027年1月1日に確認）</a></li>
+        <li><a href="#s8">次に読むとよいページ</a></li>
+      </ul>
+    </nav>
+      <div class="bl-side-cta">
+        <h2>自分に使える補助金は？</h2>
+        <p>質問に答えるだけで、AIが使えそうな補助金を判定します。</p>
+        <a class="bl-btn" href="../hantei.html">AI補助金判定を試す <span aria-hidden="true">→</span></a>
+      </div>
+    <!-- side-top:end -->
+
+    <nav class="related-links" aria-label="関連ページ">
+      <h2>関連ページ</h2>
+      <h3 class="rl-group">基礎知識・コラム・ニュース</h3>
+      <ul>
+        <li><a href="index.html">ブログの一覧</a></li>
+      </ul>
+      <h3 class="rl-group">補助金を探す・調べる</h3>
+      <ul>
+        <li><a href="../hantei.html">AI補助金判定（質問に答えて探す）</a></li>
+        <li><a href="../hitsuyo.html">やりたいこと・ほしいものから探す</a></li>
+      </ul>
+      <h3 class="rl-group">その他</h3>
+      <ul>
+        <li><a href="../consult.html">無料相談のお申し込み</a></li>
+      </ul>
+    </nav>
+</aside></div>
+  
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-top">
+      <div class="footer-info">
+        <a class="footer-brand" href="../" aria-label="補助金ネット トップ"><img src="../images/logo-header-v5.webp" alt="補助金ネット" width="200" height="60"></a>
+        <p>事業者・個人のための補助金サイト</p>
+        <p class="footer-source">募集中の補助金データ：<a href="https://www.jgrants-portal.go.jp/" target="_blank" rel="noopener">jGrants（デジタル庁）</a><br>住所検索：<a href="https://zipcloud.ibsnet.co.jp/" target="_blank" rel="noopener">zipcloud</a></p>
+        <p class="footer-contact">運営者：<a href="../policy/about.html">運営者情報</a><br>お問い合わせ：<a href="../policy/contact.html">フォーム</a></p>
+        <figure class="footer-qr">
+          <img src="../images/qr-hojyokin.png" alt="補助金ネット（hojyokin.net）へのQRコード" width="120" height="120" loading="lazy">
+          <figcaption>スマホで開く</figcaption>
+        </figure>
+      </div>
+      <nav class="footer-nav" aria-label="フッター">
+          <details class="footer-group">
+            <summary>探す</summary>
+            <ul>
+            <li><a href="../who/sole-proprietor.html">個人事業主</a></li>
+            <li><a href="../who/sme.html">中小企業</a></li>
+            <li><a href="../who/startup.html">創業・副業</a></li>
+            <li><a href="../personal/summary.html">個人の方</a></li>
+            <li><a href="../grants/prefectures.html">都道府県別</a></li>
+            <li><a href="../area/index.html">市区町村別</a></li>
+            <li><a href="../search.html">キーワード</a></li>
+            <li><a href="../grants/purposes.html">目的別</a></li>
+            <li><a href="../grants/industries.html">業種別</a></li>
+            <li><a href="../search.html?within=90&sort=end">締切が近い順</a></li>
+            </ul>
+          </details>
+          <details class="footer-group">
+            <summary>管理する</summary>
+            <ul>
+            <li><a href="../mypage.html">マイページ</a></li>
+            <li><a href="../hantei.html">AI補助金判定</a></li>
+            <li><a href="../plan.html">事業計画書AI</a></li>
+            <li><a href="../research/index.html">補助金データ</a></li>
+            <li><a href="../consult.html">無料相談</a></li>
+            </ul>
+          </details>
+          <details class="footer-group">
+            <summary>学ぶ</summary>
+            <ul>
+            <li><a href="../basics/index.html">基礎知識</a></li>
+            <li><a href="../basics/flow.html">申請の流れ</a></li>
+            <li><a href="../cases/index.html">活用事例</a></li>
+            <li><a href="../news/index.html">補助金ニュース</a></li>
+            <li><a href="../blog/index.html">ブログ</a></li>
+            <li><a href="../columns.html">コラム</a></li>
+            <li><a href="../basics/glossary.html">用語集</a></li>
+            </ul>
+          </details>
+          <details class="footer-group">
+            <summary>サイトについて</summary>
+            <ul>
+            <li><a href="../guide.html">使い方</a></li>
+            <li><a href="../policy/about.html">運営者情報</a></li>
+            <li><a href="../policy/sources.html">出典・更新方針</a></li>
+            <li><a href="../policy/contact.html">お問い合わせ</a></li>
+            <li><a href="../sitemap.html">サイトマップ</a></li>
+            </ul>
+          </details>
+        </nav>
+    </div>
+    <div class="footer-bottom">
+                  <nav aria-label="補助リンク">
+        <ul>
+          <li><a href="../policy/privacy.html">プライバシーポリシー</a></li>
+          <li><a href="../policy/terms.html">利用規約</a></li>
+          <li><a href="../policy/sources.html">出典・更新方針</a></li>
+          <li><a href="../policy/contact.html">フィードバック・バグ報告</a></li>
+          <li><a href="../sitemap.html">サイトマップ</a></li>
+        </ul>
+      </nav>
+      <p class="footer-copy">Copyright © 2026 補助金ネット. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="../site.js"></script>
+</body>
+</html>
