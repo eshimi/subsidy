@@ -1,7 +1,7 @@
 {
  "": {
-  "h": "v2:8e94d125aed3",
-  "d": "2027-01-01"
+  "h": "v2:7c0e18028911",
+  "d": "2027-01-02"
  },
  "beginner-guide.html": {
   "h": "v2:e59ff0b557b8",
@@ -72,8 +72,8 @@
   "d": "2026-10-18"
  },
  "sitemap.html": {
-  "h": "v2:012554e4c00e",
-  "d": "2027-01-01"
+  "h": "v2:c67cddf1dab5",
+  "d": "2027-01-02"
  },
  "basics/after-adoption.html": {
   "h": "v2:a7c34a684327",
@@ -401,59 +401,59 @@
  },
  "blog/2026-10-11-blog-start.html": {
   "h": "v2:73b268191cde",
-  "d": "2026-12-31"
+  "d": "2027-01-02"
  },
  "blog/2026-10-11-personal-popular-subsidies.html": {
   "h": "v2:353e5c7b3e7b",
-  "d": "2026-12-31"
+  "d": "2027-01-02"
  },
  "blog/2026-10-12-find-subsidy-in-your-city.html": {
   "h": "v2:03a614d84ce1",
-  "d": "2026-12-31"
+  "d": "2027-01-02"
  },
  "blog/2026-10-13-choose-subsidy-support.html": {
   "h": "v2:676b559e2b4d",
-  "d": "2026-12-31"
+  "d": "2027-01-02"
  },
  "blog/2026-10-13-popular-subsidies-application-steps-2.html": {
-  "h": "v2:6ab5a0c90322",
-  "d": "2027-01-01"
+  "h": "v2:c009cd45782c",
+  "d": "2027-01-02"
  },
  "blog/2026-10-13-popular-subsidies-application-steps.html": {
-  "h": "v2:68fdbc0ffb54",
-  "d": "2027-01-01"
+  "h": "v2:d62d0c363d5e",
+  "d": "2027-01-02"
  },
  "blog/2026-10-13-subsidy-for-website.html": {
   "h": "v2:e752882837e7",
-  "d": "2026-12-31"
+  "d": "2027-01-02"
  },
  "blog/2026-10-15-aimitsumori-estimate-tips.html": {
-  "h": "v2:6d54ba690eeb",
-  "d": "2027-01-01"
+  "h": "v2:f6c8cfa06edb",
+  "d": "2027-01-02"
  },
  "blog/2026-10-15-application-mistakes-checklist.html": {
-  "h": "v2:6136fdb95d2b",
-  "d": "2027-01-01"
+  "h": "v2:5b781496a40a",
+  "d": "2027-01-02"
  },
  "blog/2026-10-16-numerical-plan-tips.html": {
-  "h": "v2:b8e6fff3325b",
-  "d": "2027-01-01"
+  "h": "v2:104a5b637fea",
+  "d": "2027-01-02"
  },
  "blog/2026-10-17-eligible-expenses-basics.html": {
-  "h": "v2:28f7be7bfd47",
-  "d": "2027-01-01"
+  "h": "v2:4fce7a35c141",
+  "d": "2027-01-02"
  },
  "blog/2026-10-18-bonus-points-basics.html": {
-  "h": "v2:2994cc672c27",
-  "d": "2027-01-01"
+  "h": "v2:6971d6a09cee",
+  "d": "2027-01-02"
  },
  "blog/2026-10-19-cash-flow-prepayment.html": {
-  "h": "v2:52f8be68228a",
-  "d": "2027-01-01"
+  "h": "v2:cd094f7e5ded",
+  "d": "2027-01-02"
  },
  "blog/2026-10-20-performance-report-documents.html": {
-  "h": "v2:7e4dad9f4f86",
-  "d": "2027-01-01"
+  "h": "v2:113e45e5726c",
+  "d": "2027-01-02"
  },
  "blog/2026-10-23-jgrants-deadline-patterns.html": {
   "h": "v2:d32322c2e565",
@@ -720,28 +720,32 @@
   "d": "2026-12-28"
  },
  "blog/2026-12-28-child-support-agreement-programs.html": {
-  "h": "v2:1693fe218cbc",
-  "d": "2027-01-01"
+  "h": "v2:0f692c018320",
+  "d": "2027-01-02"
  },
  "blog/2026-12-29-scholarship-repayment-support.html": {
-  "h": "v2:1673394c3e47",
-  "d": "2027-01-01"
+  "h": "v2:b4937c12d8e2",
+  "d": "2027-01-02"
  },
  "blog/2026-12-30-subsidy-tax-return-individuals.html": {
-  "h": "v2:8bc29655e977",
-  "d": "2027-01-01"
+  "h": "v2:89e792ddf813",
+  "d": "2027-01-02"
  },
  "blog/2026-12-31-qualification-subsidy-kyoiku-kunren.html": {
   "h": "v2:b4d6b1151fec",
   "d": "2027-01-01"
  },
  "blog/2027-01-01-sole-proprietor-subsidy-tax-return.html": {
-  "h": "v2:ba8f9b157018",
-  "d": "2027-01-01"
+  "h": "v2:10355819d9e2",
+  "d": "2027-01-02"
+ },
+ "blog/2027-01-02-university-exam-fee-support.html": {
+  "h": "v2:0b51e987f12c",
+  "d": "2027-01-02"
  },
  "blog/index.html": {
-  "h": "v2:cecaeecd847e",
-  "d": "2027-01-01"
+  "h": "v2:68661a55a992",
+  "d": "2027-01-02"
  },
  "policy/about.html": {
   "h": "v2:21963a2ccc50",
@@ -864,8 +868,8 @@
   "d": "2026-12-02"
  },
  "area/koga.html": {
-  "h": "v2:e9fb790ddc3a",
-  "d": "2026-12-20"
+  "h": "v2:f2f8d6b1de64",
+  "d": "2027-01-02"
  },
  "area/koto.html": {
   "h": "v2:3df251bc624f",
@@ -876,8 +880,8 @@
   "d": "2026-12-27"
  },
  "area/machida.html": {
-  "h": "v2:ecb474a6bfa1",
-  "d": "2026-12-17"
+  "h": "v2:456bbc4242d0",
+  "d": "2027-01-02"
  },
  "area/maebashi.html": {
   "h": "v2:5f50acfa3768",
@@ -936,8 +940,8 @@
   "d": "2026-12-30"
  },
  "area/ota.html": {
-  "h": "v2:7eaa1900eb1a",
-  "d": "2026-12-17"
+  "h": "v2:254208525dad",
+  "d": "2027-01-02"
  },
  "area/pref-aichi.html": {
   "h": "v2:da0d95087bb9",
@@ -1108,8 +1112,8 @@
   "d": "2026-12-02"
  },
  "area/suginami.html": {
-  "h": "v2:b81e2fa67885",
-  "d": "2026-12-20"
+  "h": "v2:73944816bc79",
+  "d": "2027-01-02"
  },
  "area/sumida.html": {
   "h": "v2:5ff2fd5fbeac",
@@ -1156,8 +1160,8 @@
   "d": "2026-12-30"
  },
  "area/yokohama.html": {
-  "h": "v2:07a7d8627248",
-  "d": "2026-12-30"
+  "h": "v2:53f74f1084d7",
+  "d": "2027-01-02"
  },
  "area/yokosuka.html": {
   "h": "v2:38be7f0f2604",
